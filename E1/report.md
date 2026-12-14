@@ -223,7 +223,7 @@ $$
 
 | $A$ | $X$ | $I_C$ (از طریق محاسبه) | وضعیت ترانزیستور |
 | :---: | :---: | :---: | :---: |
-| $+5\text{ V}$ | $\approx 0.2\text{ V}$ (`0`) | $\approx 1.02\text{ mA}$ | اشباع (Saturation) |
+| $+5\text{ V}$ | $\approx 0.2\text{ V}$ (`0`) | $\approx 1.04\text{ mA}$ | اشباع (Saturation) |
 | $0\text{ V}$ | $5\text{ V}$ (`1`) | $0\text{ mA}$ | قطع (Cutoff) |
 | باز (Open) | $5\text{ V}$ (`1`) | $0\text{ mA}$ | قطع (Cutoff) |
 
